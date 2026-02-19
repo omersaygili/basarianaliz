@@ -1,0 +1,16 @@
+﻿# OS
+Thumbs.db
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.env
+
+# Node
+node_modules/
+
+# Visual Studio
+.vscode/
+
