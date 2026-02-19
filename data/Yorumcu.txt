@@ -1,0 +1,45 @@
+﻿TarihSehirKosu SayisiPist TuruMesafe (m)Pist DurumuAt TuruKosu Turu
+18/02/2026Antalya1Sentetik2000Normal4 Yasli AraplarHandikap 14
+18/02/2026Antalya2Kum1300Normal4 ve Yukari IngilizlerKV-6
+18/02/2026Antalya3Sentetik2100Normal4 ve Yukari IngilizlerHandikap 14
+18/02/2026Antalya4Kum2000Normal4 Yasli AraplarKV-8
+18/02/2026Antalya5Sentetik1400Normal3 Yasli IngilizlerSARTLI 4
+18/02/2026Antalya6Sentetik1600Normal3 Yasli IngilizlerMaiden
+
+YorumcuBahis turu1. ayak2. ayak3. ayak4. ayak5. ayak6. ayak
+Baris CakirGenis 6'li3,4,7,1,25,3,48,10,3,1,5,61,2,825,7,9,10,11
+Ediz SaglamGenis 6'li4,8,9,1,2,3,10,7,6,55,7,4,13,10,5,6,2,8,11214,13,8,1,11
+Fatih VarkalGenis 6'li8,7,44,5,71,2,3,4,5,6,7,8,9,10121,2,3,4,5,6,7,8,9,10,11,12,13,14,15
+Ferdi AkinciGenis 6'li4,3,1,2,8,9,7,6,10,57,5,3,43,10,8,6,5,1,212,1,31,13
+Gokhan DedeogluGenis 6'li8,9,4,1,74,5,1,2,73,8,10,512,3,410,11,13,1
+Halil KoseGenis 6'li3,2,4,6,7,8,1,9,5,104,5,36,3,51,8,221,13,11,5,14,3
+Mustafa SavGenis 6'li4,6,8,3,1,7,9,10,25,73,6,10,8,5,1121,2,3,4,5,6,7,8,9,10,11,12,13,14,15
+Kemal Demircan6'li Ganyan - 1.Kosu1,4,3,7,95,6,7,3,4,1,210,6,9,3,53,1,8,22,3,413
+Ozgur Solen6'li Ganyan - 1.Kosu1,4,2,7,3,9,86,5,1,4,7,21,3,5,6,101,2,8,9,3212,1
+Semih Canli6'li Ganyan - 1.Kosu1,7,4,3,2,5,82,5,6,1,3,410,5,312,4,311,5,8,13,1
+Tunahan Demirden6'li Ganyan - 1.Kosu3,2,1,7,8,45,6,4,710,3,1,5,68,1,5212,8,1,10,5,11
+Yunus Emre Kirbas6'li Ganyan - 1.Kosu8,4,1,75,7,6,41,2,3,4,5,6,712,310,13,1,8,3,5,11
+Altili Ustasi1. Altili7,6,5,4,14,6,3,81,6,5,712,35,13,6,3,11
+Hakki Usta1. Altili4,1,95,1,33,5,112,3,111,8,13,1,14,5
+Padok Adam1. Altili2,1,7,4,3,65,1,2,33,5,11,8,9,2212,1,11,5
+Tuyocu1. Altili4,1,10,25,3,4,13,6,1,21,8,3,921,11,8,14
+Atahan ZilciogluGENIS9,10,4,8,1,2,3,5,6,77,5,6,1,8,2,4,36,5,3,10,81212,8,1,9,11,10,5
+Hakan BulutGENIS3,5,4,9,1,73,5,2,4,73,10,5,6,11,9,825,12
+Isa EvrenGENIS1,4,8,3,7,5,2,94,2,5,7,110,8,3,5,1,613,21,13,8,5,11
+Riza AlanGENIS2,1,4,72,1,5,3,6,4,73,10,1,8,7,5,6,2,41,9213,5,11,1,3
+Suat DemiralGENIS4,8,9,10,17,5,13,5,6,8,11,8,32,313,1,14,8,5
+Cevher6'LI GANYAN - 1. Kosu3,4,9,1,5,8,7,22,4,1,3,53,8,5,10,1,412,45,8,1,14,11,13
+Emre Bayraktar6'LI GANYAN - 1. Kosu9,4,1,3,8,10,21,5,6,4,73,6,812,4,35,1,9,8,13,10
+Ufuk Demir6'LI GANYAN - 1. Kosu4,3,7,14,7,6,5,8,1,31,3,5,61,8211,12,8,5,10,1
+Cengiz AydenizAntalya 1. 6'LI4,97,8,5,1,65,3,6,8,1012,3,1,4,511,12,8,5
+Emre TemeltasAntalya 1. 6'LI4,3,9,7,85,6,7,1,33,8,10,58,1,2211,5,12,1
+Ercan OzkanAntalya 1. 6'LI4,7,9,2,31,5,2,3,6,731,2,82,38,1,5,11,13,10
+Ercan TemeltasAntalya 1. 6'LI4,3,2,7,9,1,86,5,7,1,3,25,3,6,8,10128,11,5,13,1,10
+Irfan UmutAntalya 1. 6'LI7,4,9,1,85,1,731,2,8,9,32,1,312,11,8,5,1
+Cagri Can Diktepe6'li Ganyan3,9,7,1,8,4,25,6,7,2,4,110,3,8,6,112,312,8,1,11,14
+Fuat Cakar6'li Ganyan4,2,1,7,8,95,6,23,5,61,9,32,38,1,5,13,14,11
+Gokhan Gul6'li Ganyan95,1,6,4,26,3,8,51,3,8,92,3,11,13,14,8,5,11
+Gokhan Seker6'li Ganyan1,4,7,6,8,9,105,6,2,1,33,512,311,5,1,8,14,13
+Gokhan Yalcinkaya6'li Ganyan3,7,4,2,1,8,94,5,6,23,5,61,2212,11,1,10,7,5,8
+Nurettin Guven6'li Ganyan1,4,2,3,8,7,9,105,1,3,2,4,6,7,83,6,51,8214,1,6,8,13,9
+Zadik Gokoglu6'li Ganyan9,4,7,2,10,65,1,2,7,6,3,8312,313,8,5,11,10
